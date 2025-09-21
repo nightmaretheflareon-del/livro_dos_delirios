@@ -1,0 +1,68 @@
+body {
+  font-family: 'Georgia', serif;
+  background: #0b0b0b;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.capa {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(#1a1a1a, #000);
+}
+
+.capa-img {
+  max-width: 200px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #ff4500;
+}
+
+h1, h2 {
+  margin: 10px 0;
+  color: #ff4500;
+}
+
+.menu {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu a {
+  color: #ff4500;
+  text-decoration: none;
+  font-size: 1.2em;
+}
+
+.capitulo {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 69, 0, 0.5);
+}
+
+.navegacao {
+  display: flex;
+  justify-content: space-between;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.navegacao a {
+  color: #ff4500;
+  text-decoration: none;
+  font-weight: bold;
+}
